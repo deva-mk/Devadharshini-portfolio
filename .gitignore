@@ -1,0 +1,12 @@
+node_modules/
+server/node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!.env.example
+*.zip
+.reference-study.mp4
+.reference-server.cjs
