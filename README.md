@@ -10,6 +10,8 @@ This portfolio is designed to present my technical skills, projects, experience,
 
 Inspired by creative developer portfolios, it focuses on expressive typography, interactive layouts, smooth scrolling, and advanced motion effects.
 
+🌐 Live Portfolio: https://devadharshini-portfolio.onrender.com/
+
 ## 🚀 Features
 
 - **Interactive Hero Section** — Animated typography and creative profile presentation.
